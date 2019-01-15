@@ -21,7 +21,7 @@
 1. Open your result file. The Open File prompt will require you choose a `.html` file.
    - The race's result file, found in your `exports_imports` folder. 
      - (i.e. `C:\Papyrus\NASCAR Racing 2003 Season\exports_imports\race_results.html`)
-2. (`optional`) Add a race name.
+2. Add a race name. (`optional`) 
    - Here, you can add your race's name. If your race does not have a name (I'm not that creative, either), you can leave it blank.
 3. Select Session
    - This dropdown menu will automatically populate with any sessions that were ran for this race.
